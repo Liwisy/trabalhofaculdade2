@@ -223,3 +223,10 @@ A realização do projeto permitiu aplicar na prática os conteúdos estudados e
 ### Israel Câmara
 
 Durante a elaboração do trabalho, percebi que a computação está presente em diversas atividades do dia a dia e pode tornar processos mais simples e organizados. O projeto contribuiu para meu aprendizado sobre algoritmos, organização de dados e programação em Python. Também mostrou a importância do trabalho em equipe e da colaboração para desenvolver uma solução.
+
+## 👥 Desenvolvedores 
+[Samuel Jehwrys](https://github.com/liwisy)
+[Israel Câmara Serra](https://github.com/raeelcs)
+[Guilherme de Jesus](https://github.com/seance00)
+[Gabriel Pereira](https://github.com/gabrielpereira2-bit)
+
