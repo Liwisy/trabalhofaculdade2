@@ -9,7 +9,7 @@
 | **Instituição** | Universidade Federal do Maranhão (UFMA) |
 | **Curso** | Bacharelado Interdisciplinar em Ciência e Tecnologia |
 | **Disciplina** | Fundamentos da Computação |
-| **Integrantes** | 1. Gabriel Silveira<br>2. Gabriel da Silva Pereira<br>3. Samuel Jehwrys Chagas Santos<br>4. Antonio Guilherme Teixeira de Jesus<br>5. Israel Câmara |
+| **Integrantes** | 1. Gabriel Gonçalves da Silveira<br>2. Gabriel da Silva Pereira<br>3. Samuel Jehwrys Chagas Santos<br>4. Antonio Guilherme Teixeira de Jesus<br>5. Israel Câmara |
 
 ---
 
@@ -37,7 +37,7 @@ Um programa pode gerar automaticamente a tabela de jogos sem repetições, regis
 2. Gerar as rodadas (todos contra todos).
 3. Registrar o placar de cada jogo.
 4. Calcular pontos, vitórias, empates, derrotas, gols pró, gols contra e saldo de cada time.
-5. Ordenar os times pelos critérios de desempate.
+5. Ordenar os times pelos critérios de desempate(pontos, vitórias, empates, derrotas, gols feitos e gols sofridos).
 6. Exibir os jogos e a classificação.
 
 **Padrões.**
@@ -204,9 +204,9 @@ Placares usados: Tigres 2x0 Lobos, Leões 1x1 Águias, Tigres 3x2 Águias, Lobos
 
 As reflexões abaixo são sugestões de texto para cada integrante revisar e adaptar de acordo com o que realmente aprendeu e realizou durante a disciplina.
 
-### Gabriel Silveira
+### Gabriel Gonçalves da Silveira
 
-Durante a disciplina, compreendi melhor como a computação pode ser utilizada para resolver problemas do cotidiano. No desenvolvimento deste projeto, pude relacionar conceitos como variáveis, listas, estruturas condicionais e laços de repetição com uma situação prática. Também percebi a importância de dividir um problema em etapas menores para facilitar a construção de uma solução.
+A disciplina foi fundamental para minha compreensão da utilização da computação para resolver problemas do dia a dia. Participar do desenvolvimento do projeto, desenvolveu minhas habilidades de identificar problemas e pensamento lógico para solucioná-los. Foi possível compreender e relacionar conceitos como variáveis, listas, estruturas condicionais e laços de repetição com uma situação prática. Vale ressaltar que pude perceber a importância de dividir um problema em etapas menores para facilitar a construção de uma solução.
 
 ### Gabriel da Silva Pereira
 
