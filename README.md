@@ -91,7 +91,7 @@ flowchart TD
     F -- 0 --> P([Fim])
 ```
 
-### Pseudocódigo
+##### Pseudocódigo
 
 ```text
 INÍCIO
